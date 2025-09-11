@@ -27,9 +27,11 @@ An automated irrigation system that monitors soil moisture and weather condition
 4. Run the Python script and monitor data via Power BI dashboard
 
 ## 📸 Screenshots
-*Include images of sensor setup and Power BI dashboard here*
+<img width="1000" height="500" alt="smart irrigation" src="https://github.com/user-attachments/assets/d1c393aa-b2ae-43e9-b69a-62b2d07f9f19" />
+
 
 ## 📁 Repository Contents
 - `/code` - Python scripts for automation and data logging
 - `/data` - Sample sensor data (CSV)
 - `/docs` - Project diagrams and dashboard screenshots
+
